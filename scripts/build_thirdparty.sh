@@ -50,7 +50,10 @@ if [ ! -f Vendor/lib/libvorbisenc.a ]; then
     ( cd libvorbis-1.3.7 && ac_cv_func_oggpack_writealign=yes \
       ./configure --host=$HOST CC="$CC_BIN" CFLAGS="$CFLAGS -I$PREFIX/include" LDFLAGS="$CFLAGS -L$PREFIX/lib" \
         --disable-shared --enable-static --disable-examples --disable-docs --disable-oggtest --disable-vorbistest --with-ogg="$PREFIX" || exit 1
-      make -C lib -j"$JOBS" && make -C lib install && make -C include install ) || exit 1
+      make -C lib -j"$JOBS" libvorbis.la libvorbisenc.la libvorbisfile.la || exit 1
+      mkdir -p "$PREFIX/lib" "$PREFIX/include/vorbis"
+      cp -f lib/.libs/libvorbis.a lib/.libs/libvorbisenc.a lib/.libs/libvorbisfile.a "$PREFIX/lib/" || exit 1
+      cp -f include/vorbis/codec.h include/vorbis/codec_internal.h include/vorbis/vorbisenc.h include/vorbis/vorbisfile.h "$PREFIX/include/vorbis/" 2>/dev/null || cp -f include/vorbis/*.h "$PREFIX/include/vorbis/" ) || exit 1
     for lib in libogg.a libvorbis.a libvorbisenc.a libvorbisfile.a; do
       cp -f "$PREFIX/lib/$lib" "$ROOT/Vendor/lib/" || exit 1
     done
