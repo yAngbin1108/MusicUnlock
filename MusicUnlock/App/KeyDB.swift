@@ -32,8 +32,9 @@ enum KeyDB {
         return names
     }
 
-    private static func columnText(_ stmt: OpaquePointer, _ idx: Int32) -> String? {
-        guard sqlite3_column_type(stmt, idx) != SQLITE_NULL, let c = sqlite3_column_text(stmt, idx) else { return nil }
+    private static func columnText(_ stmt: OpaquePointer?, _ idx: Int32) -> String? {
+        guard let stmt = stmt, sqlite3_column_type(stmt, idx) != SQLITE_NULL,
+              let c = sqlite3_column_text(stmt, idx) else { return nil }
         return String(cString: c)
     }
 

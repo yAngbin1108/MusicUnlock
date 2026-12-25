@@ -364,7 +364,7 @@ enum Transcoder {
         var buf = [Float](repeating: 0, count: cap * Int(ch))
         while true {
             let n = buf.withUnsafeMutableBufferPointer { p in
-                mu_ogg_decode_read(dec, p.baseAddress, Int32(cap))
+                mu_ogg_decode_read(dec, p.baseAddress, cap)
             }
             if n <= 0 { break }
             builder.append(buf, count: Int(n))
