@@ -47,7 +47,8 @@ if [ ! -f Vendor/lib/libvorbisenc.a ]; then
       curl -fsSL -o vorbis.tar.gz "https://downloads.xiph.org/releases/vorbis/libvorbis-1.3.7.tar.gz" || exit 1
       tar xzf vorbis.tar.gz || exit 1
     fi
-    ( cd libvorbis-1.3.7 && ./configure --host=$HOST CC="$CC_BIN" CFLAGS="$CFLAGS -I$PREFIX/include" LDFLAGS="$CFLAGS -L$PREFIX/lib" \
+    ( cd libvorbis-1.3.7 && ac_cv_lib_ogg_oggpack_writealign=yes ac_cv_lib_ogg_oggpack_write=yes \
+      ./configure --host=$HOST CC="$CC_BIN" CFLAGS="$CFLAGS -I$PREFIX/include" LDFLAGS="$CFLAGS -L$PREFIX/lib" \
         --disable-shared --enable-static --disable-examples --disable-docs --disable-oggtest --disable-vorbistest --with-ogg="$PREFIX" || exit 1
       make -j"$JOBS" && make install ) || exit 1
     for lib in libogg.a libvorbis.a libvorbisenc.a libvorbisfile.a; do
