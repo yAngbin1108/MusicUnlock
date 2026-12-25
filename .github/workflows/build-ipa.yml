@@ -7,7 +7,11 @@ on:
 
 jobs:
   build:
-    runs-on: macos-26
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [macos-26, macos-15]
+    runs-on: ${{ matrix.runner }}
     timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
@@ -57,5 +61,5 @@ jobs:
       - name: Upload IPA
         uses: actions/upload-artifact@v4
         with:
-          name: MusicUnlock-unsigned-ipa
+          name: MusicUnlock-unsigned-ipa-${{ matrix.runner }}
           path: MusicUnlock-unsigned.ipa
