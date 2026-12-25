@@ -134,7 +134,7 @@ int mu_mp3_close(void *enc) {
 /* ------------------------------------------------------------------ */
 /* libogg / libvorbis                                                 */
 /* ------------------------------------------------------------------ */
-extern void ogg_stream_init(void *, int) WEAK;
+extern int ogg_stream_init(void *, int) WEAK;
 extern int ogg_stream_clear(void *) WEAK;
 extern int ogg_stream_packetin(void *, void *) WEAK;
 extern int ogg_stream_flush(void *, void *) WEAK;
