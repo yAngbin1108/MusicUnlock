@@ -1,0 +1,6 @@
+build/
+Vendor/
+MusicUnlock/Resources/kugou_key.bin
+*.ipa
+.DS_Store
+xcuserdata/

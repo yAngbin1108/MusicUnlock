@@ -1,0 +1,61 @@
+name: Build IPA
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-26
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Decode kugou public key
+        run: |
+          python3 - <<'PY'
+          import lzma, pathlib
+          src = pathlib.Path('MusicUnlock/Resources/kugou_key.xz')
+          out = pathlib.Path('MusicUnlock/Resources/kugou_key.bin')
+          out.write_bytes(lzma.decompress(src.read_bytes()))
+          print('kugou_key.bin bytes:', out.stat().st_size)
+          PY
+
+      - name: Build third-party encoders (LAME + libvorbis, best effort)
+        run: |
+          bash scripts/build_thirdparty.sh || echo "::warning::third-party encoders failed; mp3/ogg targets will be disabled at runtime"
+
+      - name: Build app (unsigned)
+        run: |
+          set -o pipefail
+          xcodebuild -project MusicUnlock.xcodeproj -target MusicUnlock \
+            -configuration Release -sdk iphoneos \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
+            ONLY_ACTIVE_ARCH=NO ARCHS=arm64 \
+            build 2>&1 | tee build.log | tail -n 120
+
+      - name: Package IPA
+        run: |
+          set -e
+          APP=build/Release-iphoneos/MusicUnlock.app
+          ls -la "$APP" | head -20
+          rm -rf Payload MusicUnlock-unsigned.ipa
+          mkdir -p Payload
+          cp -R "$APP" Payload/
+          zip -qry MusicUnlock-unsigned.ipa Payload
+          shasum -a 256 MusicUnlock-unsigned.ipa
+          ls -la MusicUnlock-unsigned.ipa
+
+      - name: Upload build log on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: build.log
+
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: MusicUnlock-unsigned-ipa
+          path: MusicUnlock-unsigned.ipa

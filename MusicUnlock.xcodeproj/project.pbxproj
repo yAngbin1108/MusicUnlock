@@ -1,0 +1,356 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		43F4AF46DEAEAFD9225A3384 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADFE632D66F2A260712836B6 /* AppState.swift */; };
+		E631CEB475BEA3C3C411D66F /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C6CEAE788C94A41F5CC99B3 /* ContentView.swift */; };
+		BF31E9BB448D15577831F57B /* Decoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DFB983928880CEE37BD756A /* Decoder.swift */; };
+		68FEE1C6722EA3C75E4FEA54 /* JobCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08AA46F2496FA6944BBFB062 /* JobCard.swift */; };
+		098669F5AB6345B78694F60D /* KeyDB.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E031641972FF9198030AB85 /* KeyDB.swift */; };
+		E140CF59BBFC6EAF4B58D5F9 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AC2E9BCB6E479ECBD990D86 /* Models.swift */; };
+		502B2788D6E41E115C87B031 /* MusicUnlockApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED7B001568B87F7B80B5A282 /* MusicUnlockApp.swift */; };
+		0421CE172AEF3CDE95B0B97A /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DA08519EFF0695EDA7A1B03 /* SettingsView.swift */; };
+		9E17391386DF31620B70B79B /* ShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4A0C7C71CD33C8D0A74A682 /* ShareSheet.swift */; };
+		85D6B6F6461435EB1D56722F /* Tagger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89487616EC879B2606868240 /* Tagger.swift */; };
+		06BD430AD893CAAD613ED054 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E7F7748054C5EF9D9D46780 /* Theme.swift */; };
+		3FF8831BA6D8B67907BD298E /* Transcoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 010856AF9E332BC83E32EF96 /* Transcoder.swift */; };
+		267F5A4C4B87EC853D92C108 /* Worker.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD9962CD8DF712F952DF8EA8 /* Worker.swift */; };
+		168DD4F5A5C9F9860635F7F9 /* ZipWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3DA7B26FDCFB103CF610708 /* ZipWriter.swift */; };
+		B9D72C281A7C281EB5704120 /* mu_aes.c in Sources */ = {isa = PBXBuildFile; fileRef = 2A88B73F759B90DFABAE3332 /* mu_aes.c */; };
+		98E22FD9EACD0A3BA11BD8DC /* mu_encoders.c in Sources */ = {isa = PBXBuildFile; fileRef = 3FD65D503416915991AF974D /* mu_encoders.c */; };
+		C3D0803D89730D73D69B15FA /* mu_engine.c in Sources */ = {isa = PBXBuildFile; fileRef = 8B7380C8717EEC44495934A9 /* mu_engine.c */; };
+		6BC3A3D50645796005A03767 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AAC4F235E235B27074256C8B /* Assets.xcassets */; };
+		0374CE4819E7AA324EE27F74 /* kugou_key.bin in Resources */ = {isa = PBXBuildFile; fileRef = F095C9DA66D4AA4A18B8B6A1 /* kugou_key.bin */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		F5BF48AA40CAD7891EB709FC /* MusicUnlock.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MusicUnlock.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		ADFE632D66F2A260712836B6 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "AppState.swift"; path = "MusicUnlock/App/AppState.swift"; sourceTree = "<group>"; };
+		4C6CEAE788C94A41F5CC99B3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ContentView.swift"; path = "MusicUnlock/App/ContentView.swift"; sourceTree = "<group>"; };
+		6DFB983928880CEE37BD756A /* Decoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Decoder.swift"; path = "MusicUnlock/App/Decoder.swift"; sourceTree = "<group>"; };
+		08AA46F2496FA6944BBFB062 /* JobCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "JobCard.swift"; path = "MusicUnlock/App/JobCard.swift"; sourceTree = "<group>"; };
+		8E031641972FF9198030AB85 /* KeyDB.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "KeyDB.swift"; path = "MusicUnlock/App/KeyDB.swift"; sourceTree = "<group>"; };
+		1AC2E9BCB6E479ECBD990D86 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Models.swift"; path = "MusicUnlock/App/Models.swift"; sourceTree = "<group>"; };
+		ED7B001568B87F7B80B5A282 /* MusicUnlockApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "MusicUnlockApp.swift"; path = "MusicUnlock/App/MusicUnlockApp.swift"; sourceTree = "<group>"; };
+		3DA08519EFF0695EDA7A1B03 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SettingsView.swift"; path = "MusicUnlock/App/SettingsView.swift"; sourceTree = "<group>"; };
+		E4A0C7C71CD33C8D0A74A682 /* ShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ShareSheet.swift"; path = "MusicUnlock/App/ShareSheet.swift"; sourceTree = "<group>"; };
+		89487616EC879B2606868240 /* Tagger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Tagger.swift"; path = "MusicUnlock/App/Tagger.swift"; sourceTree = "<group>"; };
+		9E7F7748054C5EF9D9D46780 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Theme.swift"; path = "MusicUnlock/App/Theme.swift"; sourceTree = "<group>"; };
+		010856AF9E332BC83E32EF96 /* Transcoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Transcoder.swift"; path = "MusicUnlock/App/Transcoder.swift"; sourceTree = "<group>"; };
+		AD9962CD8DF712F952DF8EA8 /* Worker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "Worker.swift"; path = "MusicUnlock/App/Worker.swift"; sourceTree = "<group>"; };
+		D3DA7B26FDCFB103CF610708 /* ZipWriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "ZipWriter.swift"; path = "MusicUnlock/App/ZipWriter.swift"; sourceTree = "<group>"; };
+		2A88B73F759B90DFABAE3332 /* mu_aes.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = "mu_aes.c"; path = "MusicUnlock/engine/mu_aes.c"; sourceTree = "<group>"; };
+		3FD65D503416915991AF974D /* mu_encoders.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = "mu_encoders.c"; path = "MusicUnlock/engine/mu_encoders.c"; sourceTree = "<group>"; };
+		8B7380C8717EEC44495934A9 /* mu_engine.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = "mu_engine.c"; path = "MusicUnlock/engine/mu_engine.c"; sourceTree = "<group>"; };
+		9A5F676B381D1AD5AB71B01E /* mu_aes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "mu_aes.h"; path = "MusicUnlock/engine/mu_aes.h"; sourceTree = "<group>"; };
+		4CD8A24B150C90780BF94E9B /* mu_encoders.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "mu_encoders.h"; path = "MusicUnlock/engine/mu_encoders.h"; sourceTree = "<group>"; };
+		5FB0662D21EABDE21FEC29C1 /* mu_engine.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "mu_engine.h"; path = "MusicUnlock/engine/mu_engine.h"; sourceTree = "<group>"; };
+		6617C57BB685150FA9960EEC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Info.plist"; path = "MusicUnlock/Info.plist"; sourceTree = "<group>"; };
+		CF72B94B784278CF47CF0084 /* MusicUnlock-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "MusicUnlock-Bridging-Header.h"; path = "MusicUnlock/MusicUnlock-Bridging-Header.h"; sourceTree = "<group>"; };
+		D4623B375F981D09D10C2AE4 /* Vendor.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = "Vendor.xcconfig"; path = "MusicUnlock/Vendor.xcconfig"; sourceTree = "<group>"; };
+		AAC4F235E235B27074256C8B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = "Assets.xcassets"; path = "MusicUnlock/Assets.xcassets"; sourceTree = "<group>"; };
+		F095C9DA66D4AA4A18B8B6A1 /* kugou_key.bin */ = {isa = PBXFileReference; lastKnownFileType = file; name = "kugou_key.bin"; path = "MusicUnlock/Resources/kugou_key.bin"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7CC421A1DDB28E78FC2224AF /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		518DA81DB9B99529C0C0AEBE = {
+			isa = PBXGroup;
+			children = (
+				D1D0524B025E57AFFF263442 /* App */,
+				7B86E98FA2B577A7016EB9C3 /* engine */,
+				887A6F90336FF23D95C3914B /* Resources */,
+				6617C57BB685150FA9960EEC /* Info.plist */,
+				CF72B94B784278CF47CF0084 /* MusicUnlock-Bridging-Header.h */,
+				D4623B375F981D09D10C2AE4 /* Vendor.xcconfig */,
+				2F3A6B1E78F896718625FF06 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D1D0524B025E57AFFF263442 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				ADFE632D66F2A260712836B6 /* AppState.swift */,
+				4C6CEAE788C94A41F5CC99B3 /* ContentView.swift */,
+				6DFB983928880CEE37BD756A /* Decoder.swift */,
+				08AA46F2496FA6944BBFB062 /* JobCard.swift */,
+				8E031641972FF9198030AB85 /* KeyDB.swift */,
+				1AC2E9BCB6E479ECBD990D86 /* Models.swift */,
+				ED7B001568B87F7B80B5A282 /* MusicUnlockApp.swift */,
+				3DA08519EFF0695EDA7A1B03 /* SettingsView.swift */,
+				E4A0C7C71CD33C8D0A74A682 /* ShareSheet.swift */,
+				89487616EC879B2606868240 /* Tagger.swift */,
+				9E7F7748054C5EF9D9D46780 /* Theme.swift */,
+				010856AF9E332BC83E32EF96 /* Transcoder.swift */,
+				AD9962CD8DF712F952DF8EA8 /* Worker.swift */,
+				D3DA7B26FDCFB103CF610708 /* ZipWriter.swift */,
+			);
+			sourceTree = "<group>";
+		};
+		7B86E98FA2B577A7016EB9C3 /* engine */ = {
+			isa = PBXGroup;
+			children = (
+				2A88B73F759B90DFABAE3332 /* mu_aes.c */,
+				3FD65D503416915991AF974D /* mu_encoders.c */,
+				8B7380C8717EEC44495934A9 /* mu_engine.c */,
+				9A5F676B381D1AD5AB71B01E /* mu_aes.h */,
+				4CD8A24B150C90780BF94E9B /* mu_encoders.h */,
+				5FB0662D21EABDE21FEC29C1 /* mu_engine.h */,
+			);
+			sourceTree = "<group>";
+		};
+		887A6F90336FF23D95C3914B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				AAC4F235E235B27074256C8B /* Assets.xcassets */,
+				F095C9DA66D4AA4A18B8B6A1 /* kugou_key.bin */,
+			);
+			sourceTree = "<group>";
+		};
+		2F3A6B1E78F896718625FF06 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F5BF48AA40CAD7891EB709FC /* MusicUnlock.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		42AEFBAE01D2DFD981F7DA7D /* MusicUnlock */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F2F62AAE534BA46EC59716F3 /* Build configuration list for PBXNativeTarget "MusicUnlock" */;
+			buildPhases = (
+				303CCE6304B962FDAF287552 /* Sources */,
+				7CC421A1DDB28E78FC2224AF /* Frameworks */,
+				F964B4AC93F8CB0399137DF2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MusicUnlock;
+			productName = MusicUnlock;
+			productReference = F5BF48AA40CAD7891EB709FC /* MusicUnlock.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					42AEFBAE01D2DFD981F7DA7D = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 7EF2517A8FE63F4681EC5EEA /* Build configuration list for PBXProject "MusicUnlock" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				"zh-Hans",
+				en,
+			);
+			mainGroup = 518DA81DB9B99529C0C0AEBE;
+			productRefGroup = 2F3A6B1E78F896718625FF06 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42AEFBAE01D2DFD981F7DA7D /* MusicUnlock */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F964B4AC93F8CB0399137DF2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6BC3A3D50645796005A03767 /* Assets.xcassets in Resources */,
+				0374CE4819E7AA324EE27F74 /* kugou_key.bin in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		303CCE6304B962FDAF287552 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				43F4AF46DEAEAFD9225A3384 /* AppState.swift in Sources */,
+				E631CEB475BEA3C3C411D66F /* ContentView.swift in Sources */,
+				BF31E9BB448D15577831F57B /* Decoder.swift in Sources */,
+				68FEE1C6722EA3C75E4FEA54 /* JobCard.swift in Sources */,
+				098669F5AB6345B78694F60D /* KeyDB.swift in Sources */,
+				E140CF59BBFC6EAF4B58D5F9 /* Models.swift in Sources */,
+				502B2788D6E41E115C87B031 /* MusicUnlockApp.swift in Sources */,
+				0421CE172AEF3CDE95B0B97A /* SettingsView.swift in Sources */,
+				9E17391386DF31620B70B79B /* ShareSheet.swift in Sources */,
+				85D6B6F6461435EB1D56722F /* Tagger.swift in Sources */,
+				06BD430AD893CAAD613ED054 /* Theme.swift in Sources */,
+				3FF8831BA6D8B67907BD298E /* Transcoder.swift in Sources */,
+				267F5A4C4B87EC853D92C108 /* Worker.swift in Sources */,
+				168DD4F5A5C9F9860635F7F9 /* ZipWriter.swift in Sources */,
+				B9D72C281A7C281EB5704120 /* mu_aes.c in Sources */,
+				98E22FD9EACD0A3BA11BD8DC /* mu_encoders.c in Sources */,
+				C3D0803D89730D73D69B15FA /* mu_engine.c in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		969595A508627F35A110362C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = NO;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = NO;
+				GCC_WARN_UNUSED_VARIABLE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A3FD2624D90AA76C1E18FB70 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D4623B375F981D09D10C2AE4 /* Vendor.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_BITCODE = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/MusicUnlock/engine";
+				INFOPLIST_FILE = MusicUnlock/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yangbin.musicunlock;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = MusicUnlock/MusicUnlock-Bridging-Header.h;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DEAD_CODE_STRIPPING = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				GCC_OPTIMIZATION_LEVEL = 0;
+			};
+			name = Debug;
+		};
+		4C95F91A6D5CD87BB5DB8FDD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = NO;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = NO;
+				GCC_WARN_UNUSED_VARIABLE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		CB4CAEBFF1A865FD02635BC0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D4623B375F981D09D10C2AE4 /* Vendor.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_BITCODE = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = "$(SRCROOT)/MusicUnlock/engine";
+				INFOPLIST_FILE = MusicUnlock/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yangbin.musicunlock;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OBJC_BRIDGING_HEADER = MusicUnlock/MusicUnlock-Bridging-Header.h;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DEAD_CODE_STRIPPING = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				GCC_OPTIMIZATION_LEVEL = s;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7EF2517A8FE63F4681EC5EEA /* Build configuration list */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				969595A508627F35A110362C /* Debug */,
+				4C95F91A6D5CD87BB5DB8FDD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F2F62AAE534BA46EC59716F3 /* Build configuration list */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A3FD2624D90AA76C1E18FB70 /* Debug */,
+				CB4CAEBFF1A865FD02635BC0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}
